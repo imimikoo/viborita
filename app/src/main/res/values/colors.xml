@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="rosa">#FFEEEF</color>
+    <color name="rosita_bebe">#FFE6EF</color>
+    <color name="rosa_pinky">#FFB8D3</color>
+    <color name="pink">#FF5C9A</color>
+    <color name="rosita">#D10050</color>
+    <color name="dark_pink">#75002D</color>
+</resources>
